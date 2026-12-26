@@ -13,7 +13,7 @@
     "time": 3282,
     "timeDay": 3765,
     "timeWeek": 3452,
-    "timeMonth": 3677,
+    "timeMonth": 3664,
     "timeYear": 3482,
     "dailyMinutesDown": {
       "2025-12-28": 52,
@@ -85,7 +85,7 @@
     "time": 1820,
     "timeDay": 2806,
     "timeWeek": 2580,
-    "timeMonth": 2755,
+    "timeMonth": 2745,
     "timeYear": 2142,
     "dailyMinutesDown": {
       "2025-12-28": 50,
@@ -134,16 +134,16 @@
     "url": "https://serpong.binus-school.net/staffdesk/LoginBinusian.aspx",
     "icon": "https://icons.duckduckgo.com/ip3/serpong.binus-school.net.ico",
     "slug": "staff-desk-binus-school-serpong",
-    "status": "up",
+    "status": "down",
     "uptime": "99.55%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.33%",
-    "time": 1753,
+    "uptimeDay": "99.49%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.32%",
+    "time": 1756,
     "timeDay": 6328,
     "timeWeek": 2875,
-    "timeMonth": 2616,
+    "timeMonth": 2682,
     "timeYear": 1952,
     "dailyMinutesDown": {
       "2025-12-28": 50,
@@ -185,7 +185,8 @@
       "2026-09-03": 132,
       "2026-09-16": 173,
       "2026-10-03": 84,
-      "2026-10-02": 72
+      "2026-10-02": 72,
+      "2026-12-26": 7
     }
   },
   {
@@ -202,7 +203,7 @@
     "time": 2317,
     "timeDay": 1931,
     "timeWeek": 2063,
-    "timeMonth": 2364,
+    "timeMonth": 2392,
     "timeYear": 2429,
     "dailyMinutesDown": {
       "2025-12-28": 49,
@@ -262,7 +263,7 @@
     "time": 1367,
     "timeDay": 1948,
     "timeWeek": 1887,
-    "timeMonth": 1898,
+    "timeMonth": 1884,
     "timeYear": 1531,
     "dailyMinutesDown": {
       "2025-12-28": 48,
@@ -320,7 +321,7 @@
     "time": 1605,
     "timeDay": 1738,
     "timeWeek": 1715,
-    "timeMonth": 1761,
+    "timeMonth": 1762,
     "timeYear": 1741,
     "dailyMinutesDown": {
       "2025-12-28": 47,
@@ -376,7 +377,7 @@
     "time": 1539,
     "timeDay": 1388,
     "timeWeek": 1266,
-    "timeMonth": 1323,
+    "timeMonth": 1328,
     "timeYear": 1633,
     "dailyMinutesDown": {
       "2026-12-16": 377
