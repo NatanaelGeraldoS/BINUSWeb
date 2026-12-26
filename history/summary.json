@@ -134,17 +134,17 @@
     "url": "https://serpong.binus-school.net/staffdesk/LoginBinusian.aspx",
     "icon": "https://icons.duckduckgo.com/ip3/serpong.binus-school.net.ico",
     "slug": "staff-desk-binus-school-serpong",
-    "status": "down",
-    "uptime": "99.55%",
-    "uptimeDay": "99.49%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.32%",
-    "time": 1756,
-    "timeDay": 6328,
-    "timeWeek": 2875,
-    "timeMonth": 2682,
-    "timeYear": 1952,
+    "status": "up",
+    "uptime": "99.54%",
+    "uptimeDay": "85.41%",
+    "uptimeWeek": "97.92%",
+    "uptimeMonth": "99.52%",
+    "uptimeYear": "99.29%",
+    "time": 1761,
+    "timeDay": 4651,
+    "timeWeek": 2887,
+    "timeMonth": 2692,
+    "timeYear": 1955,
     "dailyMinutesDown": {
       "2025-12-28": 50,
       "2026-01-15": 18,
@@ -186,7 +186,7 @@
       "2026-09-16": 173,
       "2026-10-03": 84,
       "2026-10-02": 72,
-      "2026-12-26": 7
+      "2026-12-26": 210
     }
   },
   {
